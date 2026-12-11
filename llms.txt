@@ -1,0 +1,16 @@
+# Food Tours Guide SEO/GEO information
+# Site: https://foodtour.techpawz.com/
+
+## Site topic
+Taste your way through food tours, street food, and local markets. Your English-language guide to unforgettable culinary experiences.
+
+## Main paths
+- / : Home
+- /posts/ : All posts
+- /categories/ : Browse by category
+- /tags/ : Browse by tag
+- /sitemap.xml : All post URLs and modification dates
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
+- Posts: Article + BreadcrumbList JSON-LD, meta description, og:image fallback
